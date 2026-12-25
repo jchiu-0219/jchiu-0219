@@ -25,7 +25,7 @@ This is an early demo of Nouris, and major features are still coming. On the to-
 - **Quant sandbox**: create and test your own trading strategies while learning quantitative finance
 - **AI-built extensions**: describe a tool you want, and the AI builds it and adds it to Nouris for you. Mix the ones you like, so your Nouris is shaped around how you invest.
 
-**Try it:** link coming soon
+**Try it:** [nouris.base44.app](https://nouris.base44.app). Click "Try Nouris" to explore a practice account, no sign-up needed.
 
 The source code is private while Nouris is in active development.
 
